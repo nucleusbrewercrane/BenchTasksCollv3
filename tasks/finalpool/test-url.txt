@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/nucleusbrewercrane/BenchTasksCollv3/fan-dev/tasks/fan/coupon-manager/docs/task.md
